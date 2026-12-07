@@ -4,7 +4,7 @@ Website for Suds & Snouts, a one-to-one dog grooming salon in Liverpool.
 
 A plain static site (HTML, CSS and a little JavaScript), hosted on GitHub Pages from the `main` branch. No build step.
 
-- Phone: 0151 496 0123 (`tel:+441514960123`)
+- Phone: 0151 496 0123 (`tel:+441514960123`). **Placeholder:** this is from the Ofcom drama range and must be replaced with the real number before launch. Change it in the `SITE` block at the top of `js/main.js` and find-and-replace `0151 496 0123` and `+441514960123` in the HTML files and `llms.txt`.
 - Email: hello@sudsandsnouts.com
 
 ## Structure
@@ -27,8 +27,8 @@ The booking form validates everything, shows a live price estimate and a confirm
 {
   "service": "Full Groom", "size": "Medium", "addons": ["Teeth brushing"], "estimatedPrice": "£66",
   "date": "2026-11-17", "time": "10:00", "quietHour": false,
-  "dogName": "Biscuit", "breed": "Cockapoo", "ownerName": "Aoife Byrne",
-  "phone": "087 123 4567", "email": "aoife@example.ie", "notes": "", "newClient": true,
+  "dogName": "Biscuit", "breed": "Cockapoo", "ownerName": "Sam Jones",
+  "phone": "07700 900123", "email": "sam@example.co.uk", "notes": "", "newClient": true,
   "submittedAt": "2026-11-01T20:00:00.000Z"
 }
 ```
@@ -46,7 +46,9 @@ The site currently lives at `https://lukebrennan.github.io/SudsAndSnouts/`. When
 
 ## Before launch: still to do
 
-- Add the street address and Eircode to the contact section, `llms.txt` and the structured data (`address` in `index.html`), then create a Google Business Profile with the same name, phone and hours.
+- Replace the placeholder phone number (see above).
+- Create a Google Business Profile with the same name, phone and hours. There is no shopfront, so hide the address and list the areas you serve. Optionally add the postcode to the structured data (`address` in `index.html`) to strengthen local search.
+- Check the prices: they were converted from euro with the same figures.
 - Swap the stock dog photos in `assets/img/` for your own Snout Shots (keep the file names, or update `index.html`). Re-export a `.webp` copy of each.
 - Check the @sudsandsnouts Instagram, Facebook and TikTok links point to your accounts.
 
